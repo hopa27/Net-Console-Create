@@ -1,0 +1,26 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "E_xOe9aGhpdPENl9AtKhw"
+uri = "file://teller/screenshots/1-selection.svg"
+type = "image"
+title = "Screen 100 — Transaction Selection (main menu)"
+
+[[outputs]]
+id = "eRBLzvPT37ydEEO7AXGBk"
+uri = "file://teller/screenshots/2-account-details.svg"
+type = "image"
+title = "Screen 100 — Account Details (after KEY A/C NO)"
+
+[[outputs]]
+id = "PoDYVkfI_SoNqy7e6-pVn"
+uri = "file://teller/screenshots/3-transfer-review.svg"
+type = "image"
+title = "Screen 850 — Transfer Money (review before confirm)"
+
+[[outputs]]
+id = "Q70LOV8V7PGNe5K_lUXzT"
+uri = "file://teller/screenshots/4-transfer-complete.svg"
+type = "image"
+title = "Screen 850 — Transfer Complete"
